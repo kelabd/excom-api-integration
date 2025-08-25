@@ -12,8 +12,8 @@ def api_config():
     return {
         "base_url": os.getenv("BASE_URL"),
         "token": os.getenv("EXERCISE_API_TOKEN"),
-        "email": os.getenv("EXERCISE_API_EMAIL"),
-        "password": os.getenv("EXERCISE_API_PASSWORD")
+        "email": os.getenv("EMAIL"),
+        "password": os.getenv("PASSWORD")
     }
 
 @pytest.fixture(scope="session")
